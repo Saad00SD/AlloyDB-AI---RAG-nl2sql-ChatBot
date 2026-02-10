@@ -1,4 +1,3 @@
-````markdown
 # AlloyDB AI RAG + NL2SQL Chatbot (GCP)
 
 A web-based chatbot platform that intelligently routes user questions to either:
