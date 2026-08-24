@@ -67,8 +67,6 @@ Built fully on **Google Cloud Platform (GCP)** with:
 
 ## Screenshots
 
-> Add your UI screenshots inside the `screenshots/` folder and update paths below.
-
 * **AlloyDB Cluster**
 <img width="1913" height="875" alt="Screenshot 2026-01-01 203908" src="https://github.com/user-attachments/assets/0ead5e9d-c754-4f6f-a6d0-daca73e335de" />
 
